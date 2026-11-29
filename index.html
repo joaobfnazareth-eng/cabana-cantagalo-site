@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cabana Cantagalo · Seu refúgio romântico na serra do Rio</title>
+<meta name="description" content="Chalé independente para casais no Vale do Cuiabá, Itaipava (Petrópolis). Cozinha completa, fogueira, vista para as montanhas. Reserve direto pelo WhatsApp.">
+<meta name="theme-color" content="#3F4436">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cabana Cantagalo">
+<meta property="og:description" content="Seu refúgio romântico na serra do Rio. Reserve direto com a Cris pelo WhatsApp.">
+<meta property="og:image" content="img/compartilhar.jpg">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icone-32.png">
+<link rel="apple-touch-icon" href="img/icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Alegreya+Sans:wght@300;400;500;700&display=swap">
+<style>
+/* Layout: uma coluna calma, muito creme. A ordem conta uma pequena história: a chegada, o que vocês vão viver, o cuidado da Cris, e só então valores e reserva. Identidade conforme o briefing oficial (tema único, claro). */
+:root{
+  --creme:#FBF4ED;
+  --salvia:#BFC1B1;
+  --folha:#787F6B;
+  --musgo:#3F4436;
+  --rosa-nevoa:#E5D4D8;
+  --rosa-petala:#E7C3C1;
+  --rosa-flor:#D2A8B4;
+  --rosa-terra:#B99A9D;
+  --linha:#E6DDD3;
+  --rosa-botao:#96606F;      /* rosa-flor escurecido para texto branco legível (contraste 5:1) */
+  --rosa-botao-hover:#8A5464;
+  --estame:#D9CEC3;
+  --font-display:"Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body:"Alegreya Sans", "Gill Sans", "Segoe UI", system-ui, sans-serif;
+  --gutter-l:max(20px, env(safe-area-inset-left, 0px));
+  --gutter-r:max(20px, env(safe-area-inset-right, 0px));
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0}
+img{max-width:100%}
+[hidden]{display:none!important}
+body{background:var(--creme);color:var(--musgo);font-family:var(--font-body);font-weight:400;font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:600px;margin:0 auto;background:var(--creme)}
+.pad{padding-left:var(--gutter-l);padding-right:var(--gutter-r)}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;margin:0;text-wrap:balance;color:var(--musgo)}
+h2{font-size:clamp(1.85rem,7vw,2.3rem);line-height:1.15}
+h2 em{font-style:italic;color:var(--folha)}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--musgo);outline-offset:3px;border-radius:6px}
+.kicker{font-size:1rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--rosa-terra)}
+.lead{font-weight:300;font-size:1.15rem;max-width:34ch}
+section{padding-block:3.5rem}
+.stack{display:flex;flex-direction:column;gap:1.1rem}
+.divider{display:flex;justify-content:center;padding-block:.5rem}
+.divider svg{width:28px;height:28px}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.95rem 1.5rem;border-radius:999px;text-decoration:none;font-weight:500;font-size:1.05rem;letter-spacing:.01em;transition:background .2s ease,transform .2s ease}
+.btn svg{width:20px;height:20px;fill:currentColor;flex:none}
+.btn-main{background:var(--rosa-botao);color:#fff;font-weight:700}
+.btn-main:hover{background:var(--rosa-botao-hover)}
+.btn-line{border:1px solid var(--folha);color:var(--musgo)}
+.btn-line:hover{background:var(--salvia)}
+.btn-block{display:flex;width:100%}
+
+/* HERO */
+.hero{position:relative}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:1080/1350;max-height:68svh;object-fit:cover;object-position:50% 72%;object-fit:cover;max-width:100%}
+.hero .shade{position:absolute;inset:auto 0 0 0;height:60%;background:linear-gradient(to top,rgba(40,44,34,.55),rgba(40,44,34,0));pointer-events:none}
+.hero .logo{position:absolute;left:0;right:0;bottom:1.4rem;z-index:1}
+.logo-row{display:flex;align-items:center;gap:.9rem}
+.logo-row svg.flor{width:clamp(56px,16vw,78px);height:auto;flex:none}
+.logo-row .name{font-family:var(--font-display);font-weight:400;text-transform:uppercase;letter-spacing:.02em;line-height:1.02;font-size:clamp(1.7rem,8.2vw,2.5rem)}
+.hero .name{color:var(--creme)}
+.hero-under{padding-block:1.6rem 2.6rem;display:flex;flex-direction:column;gap:1.3rem;text-align:center;align-items:center}
+.slogan{text-wrap:balance;font-family:var(--font-display);font-style:italic;font-size:clamp(1.35rem,5.6vw,1.6rem);line-height:1.25}
+.hero-under small{font-size:1rem;color:var(--folha)}
+
+/* A CENA */
+.scene{background:var(--musgo);color:var(--creme)}
+.scene .kicker{color:var(--rosa-petala)!important}
+.scene strong{font-weight:700;color:var(--rosa-petala)}
+.scene p{font-size:1.15rem;font-weight:400;max-width:36ch}
+.scene p + p{margin-top:.9rem}
+.scene .big{font-family:var(--font-display);font-style:italic;font-size:1.55rem;line-height:1.3;font-weight:400}
+
+/* EXPERIÊNCIAS */
+.moments{display:flex;flex-direction:column;gap:2.4rem;margin-top:.6rem}
+.moment{margin:0}
+.moment img{display:block;width:100%;max-width:100%;border-radius:4px;object-fit:cover}
+.moment.wide img{aspect-ratio:3/2}
+.moment.tall img{aspect-ratio:4/5}
+.moment figcaption{font-family:var(--font-display);font-style:italic;font-size:1.2rem;line-height:1.35;margin-top:.7rem;padding-left:.9rem;border-left:2px solid var(--rosa-petala)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.pair .moment figcaption{font-size:1.02rem}
+.pair .moment img{aspect-ratio:3/4}
+
+/* COMODIDADES */
+.amen{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1.1rem .9rem}
+.amen li{display:flex;flex-direction:column;gap:.45rem;min-width:0}
+.amen svg{width:30px;height:30px;fill:none;stroke:var(--folha);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.amen strong{font-weight:500;font-size:1.02rem;line-height:1.25;display:block}
+.amen span{font-size:1rem;color:var(--folha);line-height:1.35;display:block}
+.gift{background:var(--rosa-nevoa);border-radius:6px;padding:1.4rem 1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.gift p{font-size:1.05rem}
+.gift .sign{font-family:var(--font-display);font-style:italic;font-size:1.25rem}
+
+/* DEPOIMENTOS */
+.reviews{display:flex;flex-direction:column;gap:1rem}
+.review{border:1px solid var(--linha);border-radius:6px;padding:1.3rem 1.3rem 1.2rem;background:#FFFBF7}
+.review{margin:0}
+.stars{color:var(--rosa-terra);letter-spacing:.15em;font-size:1rem;margin-bottom:.5rem}
+mark{background:linear-gradient(104deg,rgba(255,232,60,0) .5%,#FFE83C 2.5%,#FFEB55 95%,rgba(255,235,85,0) 99%);border-radius:.2em;color:inherit;padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.review blockquote{margin:0;font-family:var(--font-display);font-size:1.08rem;line-height:1.55;color:var(--musgo)}
+.review .who{margin-top:.7rem;font-size:1rem;font-weight:500}
+.tag{display:inline-block;background:var(--rosa-petala);color:var(--musgo);font-size:0.85rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-radius:99px;padding:.2rem .65rem;margin-bottom:.8rem}
+
+/* ANFITRIÃ */
+.host{display:grid;grid-template-columns:104px 1fr;gap:1.2rem;align-items:center}
+.host .ph{width:104px;height:104px;border-radius:50%;object-fit:cover;display:block;max-width:100%}
+.host .ph svg{width:56px;height:56px}
+.host .ph .tag{position:absolute;bottom:-.6rem;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap;font-size:0.85rem}
+.host p{font-size:1.08rem}
+.host p + p{margin-top:.4rem;color:var(--folha);font-size:1rem}
+
+/* PARA QUEM / LISTAS */
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.chips li{background:#5F6655;color:#fff;border-radius:99px;padding:.4rem .95rem;font-size:1.02rem}
+h3{font-size:1.25rem;line-height:1.2;margin-bottom:.6rem}
+.lists{display:grid;grid-template-columns:1fr;gap:2.2rem}
+.lists h3{padding-bottom:.5rem;margin-bottom:1rem;border-bottom:1px solid var(--linha)}
+.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem}
+.list li{position:relative;padding-left:1.1rem;font-size:1.02rem;line-height:1.4}
+.list li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--folha)}
+.gift h3{margin-bottom:.4rem}
+.eco{background:var(--musgo);color:var(--creme);padding-block:2rem}
+.eco .kicker{color:var(--rosa-petala)!important}
+.eco-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.35rem;font-size:1.05rem}
+
+.fineprint{margin-top:.8rem;padding-top:1.1rem;border-top:1px solid var(--linha)}
+.fineprint h4{font-family:var(--font-body);font-weight:500;font-size:1rem;letter-spacing:.14em;text-transform:uppercase;color:var(--folha);margin:0 0 .5rem}
+.fineprint .list li{font-size:1rem;color:var(--folha)}
+.fineprint .list li::before{width:4px;height:4px;background:var(--rosa-terra)}
+.fineprint strong{font-weight:500}
+.amen .ic{flex:none;width:52px;height:52px;border-radius:50%;background:var(--rosa-nevoa);display:grid;place-items:center}
+.amen .ic svg{width:28px;height:28px;stroke:var(--musgo)}
+.amen strong{font-size:1.1rem;font-weight:700;color:var(--musgo)}
+.amen span{color:#5F6655!important;font-size:1rem!important}
+.lists h3{font-weight:500;font-size:1.4rem}
+.amen .ic{background:#5F6655!important}
+.amen .ic svg{stroke:#fff!important}
+
+.flor-img{display:block;height:auto;max-width:100%}
+.divider .flor-img{width:34px}
+.direct .flor-img{width:28px;flex:none}
+.map .pin .flor-img{width:50px}
+.todo{background:#FFE83C;color:var(--musgo);padding:0 .25em;border-radius:3px}
+
+.amen-title{margin-bottom:1.6rem}
+
+.map-live{padding:0;aspect-ratio:4/3;display:block}
+.map-live iframe{width:100%;height:100%;border:0;display:block}
+
+/* VALORES */
+.values{background:var(--musgo);color:var(--creme)}
+.values h2{color:var(--creme)}
+.values .kicker{color:var(--rosa-petala)!important}
+.values .note{color:var(--creme)}
+.values .prices,.values .direct{color:var(--musgo)}
+.values .steps li::before{color:var(--rosa-petala)}
+.values .steps span{color:var(--creme);opacity:.85}
+.values .rules{border-top-color:rgba(251,244,237,.25)}
+.prices{width:100%;border-collapse:separate;border-spacing:0;background:var(--creme);border-radius:6px;overflow:hidden;font-variant-numeric:tabular-nums lining-nums}
+.prices th,.prices td{padding:.95rem .8rem;text-align:right}
+.prices th:first-child,.prices td:first-child{text-align:left}
+.prices thead th{font-size:0.92rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--folha);border-bottom:1px solid var(--linha);vertical-align:bottom}
+.prices thead th small{display:block;letter-spacing:0;text-transform:none;font-size:0.92rem;font-weight:400}
+.prices tbody tr + tr td{border-top:1px solid var(--linha)}
+.prices td:first-child{font-size:1rem}
+.prices .pix{background:var(--rosa-botao);color:#fff}
+.prices thead .pix{color:#fff!important;font-weight:700}
+.prices td.pix .cur{color:rgba(255,255,255,.85)}
+.prices tbody tr + tr td.pix{border-top-color:rgba(255,255,255,.25)}
+.prices td.pix{font-family:var(--font-display);font-size:1.6rem;line-height:1}
+.prices td.card{font-size:1.1rem;color:var(--folha)}
+.cur{font-family:var(--font-body);font-size:.6em;margin-right:.2em;color:var(--folha)}
+.note{font-size:1.02rem;color:var(--musgo)}
+.note.soft{color:var(--folha)}
+.direct{display:flex;gap:.8rem;align-items:flex-start;background:var(--creme);border-radius:6px;padding:1rem 1.1rem}
+.direct svg{width:26px;height:26px;flex:none}
+.direct p{font-size:1rem}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.9rem;counter-reset:s}
+.steps li{display:grid;grid-template-columns:2rem 1fr;gap:.8rem;align-items:baseline;counter-increment:s}
+.steps li::before{content:counter(s);font-family:var(--font-display);font-style:italic;font-size:1.5rem;color:var(--musgo);line-height:1}
+.steps strong{font-weight:500}
+.steps span{display:block;font-size:1.02rem;color:var(--musgo);opacity:.85}
+.rules{border-top:1px solid rgba(63,68,54,.25);padding-top:1rem;display:flex;flex-direction:column;gap:.55rem;font-size:1.02rem}
+
+/* ONDE FICA */
+.near{list-style:none;margin:0;padding:0}
+.near li{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--linha);font-size:1rem}
+.near li:last-child{border-bottom:0}
+.near .d{color:var(--rosa-terra);white-space:nowrap;font-variant-numeric:tabular-nums}
+.map{background:var(--salvia);border-radius:6px;aspect-ratio:16/9;max-width:100%;display:grid;place-items:center;text-align:center;padding:1rem;color:var(--musgo);position:relative;overflow:hidden}
+.map svg.bg{position:absolute;inset:0;width:100%;height:100%}
+.map .pin{position:relative;display:flex;flex-direction:column;align-items:center;gap:.4rem}
+.map .pin svg{width:46px;height:46px}
+.map .pin strong{font-family:var(--font-display);font-weight:400;font-size:1.25rem}
+.map .pin span{font-size:1rem}
+
+/* CONVITE FINAL */
+.invite{text-align:center;align-items:center}
+.invite h2{font-style:italic}
+.invite p{max-width:32ch}
+.phone{display:flex;align-items:center;justify-content:center;gap:.6rem;font-size:1.02rem;color:var(--folha)}
+.phone span{user-select:all;font-variant-numeric:tabular-nums}
+.phone button{font:inherit;font-size:1rem;background:transparent;color:var(--musgo);border:1px solid var(--folha);border-radius:99px;padding:.2rem .7rem;cursor:pointer}
+
+/* RODAPÉ */
+footer{background:var(--musgo);color:var(--creme);padding-block:0 7rem;display:flex;flex-direction:column;gap:1.4rem;font-size:1.02rem}
+footer .logo-row .name{color:var(--creme);font-size:1.35rem}
+footer .logo-row svg.flor{width:46px}
+footer a{color:var(--creme);font-weight:500}
+footer .logo-band{background:var(--salvia);margin-left:calc(-1*var(--gutter-l));margin-right:calc(-1*var(--gutter-r));padding:2rem var(--gutter-r) 2rem var(--gutter-l)}
+footer .logo-img{display:block;width:min(300px,80%);height:auto;max-width:100%}
+footer .links{display:flex;flex-direction:column;gap:.35rem}
+footer .platforms{border-top:1px solid rgba(251,244,237,.2);padding-top:1.2rem;color:var(--creme);font-size:1rem;display:flex;flex-direction:column;gap:.6rem}
+footer .platforms div{display:flex;gap:.5rem;flex-wrap:wrap}
+footer .platforms a{border:1px solid rgba(251,244,237,.5);border-radius:99px;padding:.3rem .85rem;text-decoration:none;font-size:1rem}
+
+/* BARRA FIXA */
+.sticky{position:fixed;left:0;right:0;bottom:calc(1rem + env(safe-area-inset-bottom, 0px));z-index:20;display:flex;justify-content:center;padding-left:var(--gutter-l);padding-right:var(--gutter-r);pointer-events:none;transition:opacity .3s ease,transform .3s ease}
+.sticky.hide{opacity:0;transform:translateY(20px)}
+.sticky .btn{pointer-events:auto;box-shadow:0 10px 28px rgba(40,44,34,.32),0 0 0 1px rgba(251,244,237,.25)}
+@media (prefers-reduced-motion:reduce){.sticky,.btn{transition:none}}
+@media (min-width:640px){.wrap{box-shadow:0 0 0 1px var(--linha)}}
+</style>
+
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="petal"><path d="M0,-5 C-8,-9 -21,-20 -20,-34 C-19,-42 -12,-47 -6,-47 L0,-41 L6,-47 C12,-47 19,-42 20,-34 C21,-20 8,-9 0,-5 Z"/></g>
+    <g id="stamen"><line x1="0" y1="-6" x2="0" y2="-27"/><circle cx="0" cy="-28.5" r="1.9"/></g>
+    <g id="stamen-s"><line x1="0" y1="-6" x2="0" y2="-20"/><circle cx="0" cy="-21.3" r="1.5"/></g>
+    <symbol id="flor" viewBox="-50 -50 100 100">
+      <g class="petals">
+        <use href="#petal"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/>
+      </g>
+      <g class="stamens" stroke-width="1" stroke-linecap="round">
+        <use href="#stamen" transform="rotate(-10)"/><use href="#stamen" transform="rotate(10)"/>
+        <use href="#stamen" transform="rotate(62)"/><use href="#stamen" transform="rotate(82)"/>
+        <use href="#stamen" transform="rotate(134)"/><use href="#stamen" transform="rotate(154)"/>
+        <use href="#stamen" transform="rotate(206)"/><use href="#stamen" transform="rotate(226)"/>
+        <use href="#stamen" transform="rotate(278)"/><use href="#stamen" transform="rotate(298)"/>
+        <use href="#stamen-s" transform="rotate(36)"/><use href="#stamen-s" transform="rotate(108)"/><use href="#stamen-s" transform="rotate(180)"/><use href="#stamen-s" transform="rotate(252)"/><use href="#stamen-s" transform="rotate(324)"/>
+        <use href="#stamen-s"/><use href="#stamen-s" transform="rotate(72)"/><use href="#stamen-s" transform="rotate(144)"/><use href="#stamen-s" transform="rotate(216)"/><use href="#stamen-s" transform="rotate(288)"/>
+      </g>
+      <circle r="6.5" class="center"/>
+      <g class="dots"><circle cx="0" cy="-3" r="1.1"/><circle cx="2.9" cy="-.9" r="1.1"/><circle cx="1.8" cy="2.4" r="1.1"/><circle cx="-1.8" cy="2.4" r="1.1"/><circle cx="-2.9" cy="-.9" r="1.1"/></g>
+    </symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></symbol>
+  </defs>
+</svg>
+<style>
+/* cores da flor por contexto */
+.flor-creme{fill:var(--creme)} .flor-creme .stamens{stroke:var(--estame);fill:var(--estame)} .flor-creme .center{fill:var(--estame)} .flor-creme .dots{fill:var(--creme)}
+.flor-musgo{fill:var(--musgo)} .flor-musgo .stamens{stroke:var(--creme);fill:var(--creme)} .flor-musgo .center{fill:var(--creme)} .flor-musgo .dots{fill:var(--musgo)}
+.flor-rosa{fill:var(--rosa-flor)} .flor-rosa .stamens{stroke:var(--creme);fill:var(--creme)} .flor-rosa .center{fill:var(--creme)} .flor-rosa .dots{fill:var(--rosa-flor)}
+</style>
+
+<div class="wrap">
+
+  <header class="hero">
+    <img src="img/capa-full.jpg" alt="Cabana Cantagalo, seu refúgio romântico na serra do Rio: a cabana vista por entre folhas de bananeira, com a pedra ao fundo" width="1080" height="1350">
+  </header>
+
+  <section class="scene pad">
+    <div class="stack">
+      <div class="kicker" style="color:var(--musgo)">A cabana</div>
+      <p>Vocês acordam com o <strong>canto dos pássaros</strong> e o sol da manhã na varanda. O café é de vocês, sem pressa, com a <strong>vista das montanhas</strong>.</p>
+      <p>O resto do dia também. Um passeio até a cachoeira, uma trilha, uma escalada ou simplesmente uma espreguiçadeira no gramado. Quando o sol se põe, o céu muda de cor, a fogueira acende e o <strong>silêncio da serra</strong> toma conta.</p>
+      <p>À noite, o romance acontece sem esforço: a luz da fogueira, a cama com vista para o mato, o <strong>céu estrelado</strong> sem as luzes da cidade, e um <strong>jantar com vinho</strong> feito a dois, com amor.</p>
+      <p>Seja uma <strong>comemoração</strong>, um <strong>pedido de casamento</strong> ou só um <strong>fim de semana para desligar</strong>, a cabana cabe no que vocês quiserem viver.</p>
+    </div>
+  </section>
+
+  <section class="pad">
+    <div class="stack">
+      <div class="kicker">Como são os dias aqui</div>
+      <div class="moments">
+        <figure class="moment tall">
+          <img src="img/hero.jpg" alt="A Cris e um hóspede tomando café no gramado, com bananeiras e a serra ao fundo" loading="lazy">
+          <figcaption>Mesa com cadeiras no gramado, com vista para as montanhas.</figcaption>
+        </figure>
+        <div class="pair">
+          <figure class="moment">
+            <img src="img/cama-porta.jpg" alt="Vista da cama para a porta de vidro aberta, com o jardim lá fora" loading="lazy">
+            <figcaption>Cama queen com vista para o verde.</figcaption>
+          </figure>
+          <figure class="moment">
+            <img src="img/livro.jpg" alt="Livro sobre a mesa do jardim, com espreguiçadeiras ao fundo" loading="lazy">
+            <figcaption>Livros, jogos e espreguiçadeiras.</figcaption>
+          </figure>
+        </div>
+        <figure class="moment tall">
+          <img src="img/fogueira-v.jpg" alt="Roda de pedras da fogueira com duas cadeiras de madeira, vista por entre folhas" loading="lazy">
+          <figcaption>Área da fogueira com cadeiras. Lenha para uma noite de fogueira.</figcaption>
+        </figure>
+        <div class="pair">
+          <figure class="moment">
+            <img src="img/varanda.jpg" alt="Hóspede ao sol numa poltrona da varanda" loading="lazy">
+            <figcaption>Varanda com sol da manhã.</figcaption>
+          </figure>
+          <figure class="moment">
+            <img src="img/porsol.jpg" alt="Pôr do sol entre galhos, com montanhas ao fundo" loading="lazy">
+            <figcaption>Lindo pôr do sol para o vale.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" style="padding-top:0">
+    <div class="stack">
+      <div class="kicker">Para quem é</div>
+      <ul class="chips">
+        <li>Casais</li>
+        <li>Pedidos de casamento e namoro</li>
+        <li>Comemorações</li>
+        <li>Desconexão e detox digital</li>
+        <li>Quem viaja só</li>
+      </ul>
+      <p>Para descansar, contemplar, fazer caminhadas, escaladas, trilhas, mountain bike, cavalgada ou ir até uma cachoeira.</p>
+    </div>
+  </section>
+
+  <section class="pad" style="padding-top:0">
+    <div class="stack">
+      <div class="divider"><img class="flor-img" src="img/flor-rosa.png" alt="" width="240" height="235"></div>
+      <div class="kicker">O que você encontra</div>
+      <h2 class="amen-title">Tudo pronto para a sua estadia.</h2>
+      <div class="lists">
+        <div>
+          <h3>No chalé</h3>
+          <ul class="amen">
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M4 24V10"/><path d="M28 24v-6"/><path d="M4 18h24"/><path d="M4 24h24"/><path d="M8 18v-3a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v3"/></svg></span><div><strong>Cama queen</strong><span>com roupa de cama</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M9 5h14v22H9z"/><path d="M9 11h14M9 17h14"/><path d="M6 5h20"/></svg></span><div><strong>Toalhas</strong><span>e toalheiro elétrico</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M12 12h8v14a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2z"/><path d="M14 12V8h4v4"/><path d="M18 8h4"/><path d="M15 18h2"/></svg></span><div><strong>Sabonete, xampu</strong><span>e condicionador</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M6 14h20v10a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><path d="M3 14h26"/><path d="M11 9c0-2 1.5-2.5 1.5-4.5M16 9c0-2 1.5-2.5 1.5-4.5M21 9c0-2 1.5-2.5 1.5-4.5"/></svg></span><div><strong>Cozinha completa</strong><span>fogão, geladeira, micro-ondas, cafeteira, liquidificador e mixer</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M6 12h16v8a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z"/><path d="M22 14h2a3 3 0 0 1 0 6h-2"/><path d="M11 4c0 2-1.5 2.5-1.5 4.5M16 4c0 2-1.5 2.5-1.5 4.5"/></svg></span><div><strong>Café e temperos</strong><span>pó de café, óleo, azeite, sal, açúcar, adoçante e filtro de água</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M4 12a17 17 0 0 1 24 0"/><path d="M8.5 16.5a11 11 0 0 1 15 0"/><path d="M12.5 21a5 5 0 0 1 7 0"/><circle cx="16" cy="25" r="1.3"/></svg></span><div><strong>Wi-Fi de fibra óptica</strong><span>alta velocidade</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M4 26h24"/><path d="M8 26V14M24 26V14"/><path d="M5 14h22"/><path d="M11 14V8h10v6"/></svg></span><div><strong>Mesa de trabalho</strong><span>com cadeira</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M16 3v26M5 9.5l22 13M27 9.5L5 22.5"/><path d="M12.5 5L16 8.5 19.5 5M12.5 27L16 23.5 19.5 27"/></svg></span><div><strong>Ar-condicionado</strong><span>aquecedor e ventilador</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M16 8c-3-2-7-2-11-1v18c4-1 8-1 11 1 3-2 7-2 11-1V7c-4-1-8-1-11 1z"/><path d="M16 8v18"/></svg></span><div><strong>Jogos e livros</strong><span>para os dias sem pressa</span></div></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Área externa privativa</h3>
+          <ul class="amen">
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M4 24l7-12 5 8h12"/><path d="M8 28l3-4M24 28v-8"/><circle cx="24" cy="8" r="3"/></svg></span><div><strong>Espreguiçadeiras</strong><span>no gramado</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M6 4v25"/><path d="M6 5h8a5 5 0 0 1 5 5v2"/><path d="M13 12h12"/><path d="M15 17v1.5M19 17v2.5M23 17v1.5M17 22v1.5M21 22v1.5M19 26v1.5"/></svg></span><div><strong>Chuveiro externo</strong><span>no jardim</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 32 32"><ellipse cx="16" cy="12" rx="10" ry="3"/><path d="M16 15v12M11 27h10"/><path d="M4 18v9M4 22h4v5"/><path d="M28 18v9M28 22h-4v5"/></svg></span><div><strong>Mesa com cadeiras</strong><span>ao ar livre</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M16 4c1.5 4 5.5 6 5.5 11.5a5.5 5.5 0 0 1-11 0C10.5 12 13 10.5 13 7c1.4 1 2.3 2.3 3 3.5"/><path d="M6 28l20-4M6 24l20 4"/></svg></span><div><strong>Fogueira com cadeiras</strong><span>e lenha para uma noite</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M6 13h20a10 10 0 0 1-20 0z"/><path d="M9 9h14"/><path d="M11 22l-3 6M21 22l3 6"/></svg></span><div><strong>Churrasqueira</strong><span>portátil</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M4 8v18M28 8v18"/><path d="M4 12c4 8 20 8 24 0"/><path d="M4 12c5 4 19 4 24 0"/></svg></span><div><strong>Área para rede</strong><span>para descansar</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M5 20l2-7a3 3 0 0 1 3-2h12a3 3 0 0 1 3 2l2 7"/><path d="M4 20h24v5H4z"/><circle cx="9" cy="25" r="1.5"/><circle cx="23" cy="25" r="1.5"/></svg></span><div><strong>Estacionamento</strong><span>na cabana</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 32 32"><path d="M2 26l9-13 6 8 4-5 9 10z"/><circle cx="23" cy="8" r="2.5"/></svg></span><div><strong>Vista</strong><span>para montanhas e vale</span></div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="fineprint">
+        <h4>Bom saber</h4>
+        <ul class="list">
+          <li>Chalé independente, com entrada separada e cerca. É bem seguro, inclusive para quem viaja só.</li>
+          <li>Sem TV, o tempo é para conversar, ler ou olhar a serra.</li>
+          <li>A cozinha é completa, com café e temperos. Mercados a 10 minutos.</li>
+          <li><strong>Entrada autônoma.</strong> Informamos sobre as chaves assim que a reserva é confirmada.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" style="padding-top:0" id="hospedes">
+    <div class="stack">
+      <div class="kicker">Quem já ficou aqui</div>
+      <h2>O que dizem os hóspedes</h2>
+      <p class="note soft">Trechos de avaliações reais do Airbnb.</p>
+      <div class="reviews">
+        <figure class="review">
+          <div class="stars" aria-label="5 estrelas">★★★★★</div>
+          <blockquote>A cabana tem total privacidade, cercada de verde, <mark>só se ouve o canto dos pássaros</mark>. Da varanda pode-se apreciar <mark>um pôr do sol belíssimo enquanto toma um café</mark>. […] Nesse lugar você nem sente falta da tv. […] A área da fogueira muito aconchegante.</blockquote>
+          <figcaption class="who">Andressa · abril de 2026</figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" aria-label="5 estrelas">★★★★★</div>
+          <blockquote>O espaço é <mark>perfeito para um final de semana de descanso em casal</mark>, cheio de plantinhas, bichinhos e muita privacidade. A área externa com lareira é o toque especial do local! […] Cris nos recebeu muito bem, <mark>nos sentimos muito acolhidos</mark>.</blockquote>
+          <figcaption class="who">Pedro · junho de 2026</figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" aria-label="5 estrelas">★★★★★</div>
+          <blockquote>Foi tudo muito especial! A Cabana é impecável, a privacidade e conforto foram fundamentais para <mark>nossos dias de fuga da cidade</mark>. A Cris é muito gentil e foi muito carinhosa conosco.</blockquote>
+          <figcaption class="who">Viviane · julho de 2026</figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" aria-label="5 estrelas">★★★★★</div>
+          <blockquote>Amei a estadia. Cris sempre muito solícita quando precisávamos! Lugar excelente para <mark>relaxar, se desligar e conectar com a natureza</mark>! Com certeza voltarei mais vezes.</blockquote>
+          <figcaption class="who">Nicole · maio de 2026</figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" aria-label="5 estrelas">★★★★★</div>
+          <blockquote>Amamos a estadia na cabana cantagalo, <mark>um refúgio de paz incrível</mark>. Descansamos muito e nos sentimos em casa.</blockquote>
+          <figcaption class="who">Vinicius · abril de 2026</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" style="padding-top:0">
+    <div class="stack">
+      <div class="kicker">A anfitriã</div>
+      <div class="host">
+        <img class="ph" src="img/cris.jpg" alt="A Cris tomando café numa caneca vermelha" width="104" height="104">
+        <div>
+          <p>Quem recebe vocês é a <strong>Cris</strong>.</p>
+          <p>Ela mora ao lado e geralmente está disponível durante a estadia, para dar dicas da região e explicar o funcionamento da casa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="values pad" id="valores">
+    <div class="stack">
+      <div class="kicker" style="color:var(--musgo)">Valores e reserva</div>
+      <h2>Diária para duas pessoas</h2>
+      <table class="prices">
+        <thead><tr><th scope="col">Diária</th><th scope="col" class="pix">No PIX</th><th scope="col">No cartão<small>em até 6x</small></th></tr></thead>
+        <tbody>
+          <tr><td>Domingo a quinta</td><td class="pix"><span class="cur">R$</span>300</td><td class="card"><span class="cur">R$</span>340</td></tr>
+          <tr><td>Sexta e sábado</td><td class="pix"><span class="cur">R$</span>345</td><td class="card"><span class="cur">R$</span>385</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Um fim de semana de sexta a domingo (2 noites) fica em <strong>R$ 690 no PIX</strong> ou <strong>R$ 770 no cartão</strong>.</p>
+      <p class="note">Os valores podem variar em feriados e datas especiais.</p>
+      <div class="direct">
+        <img class="flor-img" src="img/flor-musgo.png" alt="" width="240" height="235">
+        <p>Reservando direto com a Cris, vocês pagam <strong>até 25% a menos</strong> do que no Airbnb.</p>
+      </div>
+      <ol class="steps" id="reserva">
+        <li><div><strong>Vocês escolhem a data</strong><span>A Cris confirma a disponibilidade pelo WhatsApp.</span></div></li>
+        <li><div><strong>Sinal de 50%</strong><span>Para garantir a reserva.</span></div></li>
+        <li><div><strong>O restante no check-in</strong><span>A outra metade, no dia em que vocês chegam.</span></div></li>
+      </ol>
+      <div class="rules">
+        <p>Nos finais de semana, a estadia mínima é de 2 noites.</p>
+        <p>Cancelando com pelo menos 5 dias de antecedência, o sinal é devolvido.</p>
+      </div>
+      <a class="btn btn-main btn-block wa-inline" href="https://wa.me/5521996071070?text=Oi%2C%20Cris%21%20Vi%20a%20p%C3%A1gina%20da%20cabana%20e%20os%20valores%2C%20e%20queria%20consultar%20a%20disponibilidade%20para%20as%20datas%3A%20" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Reservar pelo WhatsApp</a>
+    </div>
+  </section>
+
+  <section class="pad" id="onde">
+    <div class="stack">
+      <div class="kicker">Onde fica</div>
+      <h2>Na Região Serrana, perto de Itaipava</h2>
+      <div class="map map-live">
+        <iframe title="Mapa da região do Vale do Cuiabá, Itaipava" src="https://www.google.com/maps?q=Vale+do+Cuiab%C3%A1,+Itaipava,+Petr%C3%B3polis+-+RJ&amp;z=12&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <p class="note soft">O endereço exato é enviado depois da reserva confirmada.</p>
+      <ul class="near">
+        <li><span>Mercados e restaurantes</span><span class="d">10 min</span></li>
+        <li><span>São José Mountain Bike</span><span class="d">10 min</span></li>
+        <li><span>Haras Arion</span><span class="d">10 min</span></li>
+        <li><span>Cachoeira da Macumba</span><span class="d">20 min</span></li>
+        <li><span>Trilha do Pinheirinho, no Vale da Lua</span><span class="d">20 min</span></li>
+        <li><span>Centro de Itaipava</span><span class="d">25 min</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="eco pad">
+    <div class="stack">
+      <div class="kicker" style="color:var(--musgo)">Meio ambiente</div>
+      <ul class="eco-list">
+        <li>Energia solar com sistema híbrido</li>
+        <li>Água de nascente</li>
+        <li>Coleta de água da chuva</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="pad" id="convite" style="padding-top:1rem">
+    <div class="stack invite">
+      <div class="divider"><img class="flor-img" src="img/flor-rosa.png" alt="" width="240" height="235"></div>
+      <h2>Qual data vocês têm em mente?</h2>
+      <p class="lead">Mandem pelo WhatsApp e a Cris responde com a disponibilidade.</p>
+      <a class="btn btn-main btn-block wa-inline" href="https://wa.me/5521996071070?text=Oi%2C%20Cris%21%20Vi%20a%20p%C3%A1gina%20da%20cabana%20e%20os%20valores%2C%20e%20queria%20consultar%20a%20disponibilidade%20para%20as%20datas%3A%20" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Reservar pelo WhatsApp</a>
+      <div class="phone"><span id="tel">(21) 99607-1070</span><button type="button" id="copy">Copiar</button></div>
+    </div>
+  </section>
+
+  <footer class="pad">
+    <div class="logo-band"><img class="logo-img" src="img/logo.jpg" alt="Cabana Cantagalo" width="900" height="250"></div>
+    <div class="links">
+      <a href="https://www.instagram.com/cabanacantagalo/" target="_blank" rel="noopener">@cabanacantagalo</a>
+      <a href="https://wa.me/5521996071070?text=Oi%2C%20Cris%21%20Vi%20a%20p%C3%A1gina%20da%20cabana%20e%20os%20valores%2C%20e%20queria%20consultar%20a%20disponibilidade%20para%20as%20datas%3A%20" target="_blank" rel="noopener">WhatsApp (21) 99607-1070</a>
+    </div>
+    <div class="platforms">
+      <p>Preferem reservar por uma plataforma? Também é possível pelo Airbnb ou pelo Booking, com as taxas cobradas por elas.</p>
+      <div><a href="https://www.airbnb.com.br/rooms/821872694417155089" target="_blank" rel="noopener">Airbnb ↗</a><a href="https://www.booking.com/hotel/br/cabana-cantagalo.pt-br.html" target="_blank" rel="noopener">Booking ↗</a></div>
+    </div>
+  </footer>
+</div>
+
+<div class="sticky" id="sticky">
+  <a class="btn btn-main" id="float-btn" href="#valores" data-wa="https://wa.me/5521996071070?text=Oi%2C%20Cris%21%20Vi%20a%20p%C3%A1gina%20da%20cabana%20e%20os%20valores%2C%20e%20queria%20consultar%20a%20disponibilidade%20para%20as%20datas%3A%20"><svg hidden><use href="#wa"/></svg><span>Ver valores e reservar</span></a>
+</div>
+
+<script>
+(function(){
+  // Botão flutuante em duas etapas: primeiro leva aos valores; depois que a tabela de preços foi vista, abre o WhatsApp.
+  // Some enquanto um botão de WhatsApp da própria página (valores ou convite final) está na tela.
+  var sticky=document.getElementById('sticky'), fb=document.getElementById('float-btn');
+  var table=document.querySelector('.prices'), inline=[].slice.call(document.querySelectorAll('.wa-inline'));
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var seen=false, ticking=false;
+  function setMode(wa){
+    fb.querySelector('svg').hidden=!wa;
+    fb.querySelector('span').textContent=wa?'Reservar pelo WhatsApp':'Ver valores e reservar';
+    if(wa){fb.href=fb.dataset.wa;fb.target='_blank';fb.rel='noopener';}
+    else{fb.href='#valores';fb.removeAttribute('target');}
+  }
+  function update(){
+    ticking=false;
+    var h=window.innerHeight;
+    if(!seen && table.getBoundingClientRect().bottom<h*.9){seen=true;setMode(true);}
+    var hide=inline.some(function(el){var r=el.getBoundingClientRect();return r.top<h && r.bottom>0;});
+    sticky.classList.toggle('hide',hide);sticky.setAttribute('aria-hidden',hide?'true':'false');fb.tabIndex=hide?-1:0;
+  }
+  fb.addEventListener('click',function(e){
+    if(seen) return;
+    e.preventDefault();
+    document.getElementById('valores').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+  });
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
+  window.addEventListener('resize',update);
+  update();
+  var btn=document.getElementById('copy');
+  btn.addEventListener('click',function(){
+    function ok(){btn.textContent='Copiado';setTimeout(function(){btn.textContent='Copiar'},1800);}
+    function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById('tel'));var s=getSelection();s.removeAllRanges();s.addRange(r);}
+    try{navigator.clipboard.writeText('21996071070').then(ok,sel);}catch(e){sel();}
+  });
+  document.querySelectorAll('[data-pending]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();});});
+})();
+</script>
+</body>
+</html>
