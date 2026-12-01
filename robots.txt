@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://joaobfnazareth-eng.github.io/cabana-cantagalo-site/sitemap.xml
+Sitemap: https://www.cabanacantagalo.com.br/sitemap.xml
