@@ -205,7 +205,7 @@
    "name": "Como reservar?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Pelo WhatsApp (21) 99607-1070. A reserva é confirmada com sinal de 50%; o restante é pago no check-in. Também é possível reservar pelo Airbnb ou Booking, com as taxas das plataformas."
+    "text": "Pelo WhatsApp (21) 99607-1070. No PIX, a reserva é confirmada com sinal de 50% e o restante é pago no check-in; no cartão, o valor total é parcelado em até 6x. Também é possível reservar pelo Airbnb ou Booking, com as taxas das plataformas."
    }
   },
   {
@@ -221,7 +221,7 @@
    "name": "Qual a política de cancelamento?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Cancelando com pelo menos 5 dias de antecedência, o sinal é devolvido."
+    "text": "Cancelando com pelo menos 5 dias de antecedência, o valor pago é devolvido."
    }
   },
   {
@@ -416,6 +416,20 @@ h3{font-size:1.25rem;line-height:1.2;margin-bottom:.6rem}
 .map-live{padding:0;aspect-ratio:4/3;display:block}
 .map-live iframe{width:100%;height:100%;border:0;display:block}
 
+.prices td.card .inst{display:block;font-family:var(--font-body);font-size:.85rem;color:var(--folha);margin-top:.2rem;white-space:nowrap}
+.near-title{font-size:1rem;font-weight:500;color:var(--musgo);margin:.4rem 0 -.4rem}
+.steps span b{font-weight:700}
+.steps span + span{margin-top:.35rem}
+.pacote{background:var(--rosa-botao);color:#fff;border-radius:6px;padding:1.4rem 1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.pacote-tag{align-self:flex-start;background:#fff;color:var(--rosa-botao);font-weight:700;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;border-radius:99px;padding:.25rem .8rem}
+.pacote-noites{font-size:1.05rem}
+.pacote-datas{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.pacote-datas li{border:1px solid rgba(255,255,255,.6);border-radius:99px;padding:.3rem .85rem;font-variant-numeric:tabular-nums}
+.pacote-preco{font-family:var(--font-display);font-size:2.4rem;line-height:1.1;margin-top:.3rem;font-variant-numeric:lining-nums}
+.pacote-preco .cur{color:rgba(255,255,255,.85)}
+.pacote-desc{font-family:var(--font-body);font-size:.95rem;font-weight:700;background:var(--rosa-petala);color:var(--musgo);border-radius:99px;padding:.15rem .6rem;vertical-align:middle;margin-left:.3rem}
+.pacote-parc{font-size:1.1rem}
+
 /* VALORES */
 .values{background:var(--musgo);color:var(--creme)}
 .values h2{color:var(--creme)}
@@ -455,7 +469,7 @@ h3{font-size:1.25rem;line-height:1.2;margin-bottom:.6rem}
 .near{list-style:none;margin:0;padding:0}
 .near li{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--linha);font-size:1rem}
 .near li:last-child{border-bottom:0}
-.near .d{color:var(--rosa-terra);white-space:nowrap;font-variant-numeric:tabular-nums}
+.near .d{color:var(--musgo);font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
 .map{background:var(--salvia);border-radius:6px;aspect-ratio:16/9;max-width:100%;display:grid;place-items:center;text-align:center;padding:1rem;color:var(--musgo);position:relative;overflow:hidden}
 .map svg.bg{position:absolute;inset:0;width:100%;height:100%}
 .map .pin{position:relative;display:flex;flex-direction:column;align-items:center;gap:.4rem}
@@ -534,8 +548,8 @@ footer .platforms a{border:1px solid rgba(251,244,237,.5);border-radius:99px;pad
   <section class="scene pad">
     <div class="stack">
       <div class="kicker" style="color:var(--musgo)">A cabana</div>
-      <p>Vocês acordam com o <strong>canto dos pássaros</strong> e o sol da manhã na varanda. O café é de vocês, sem pressa, com a <strong>vista das montanhas</strong>.</p>
-      <p>O resto do dia também. Um passeio até a cachoeira, uma trilha, uma escalada ou simplesmente uma espreguiçadeira no gramado. Quando o sol se põe, o céu muda de cor, a fogueira acende e o <strong>silêncio da serra</strong> toma conta.</p>
+      <p>Vocês acordam com o <strong>canto dos pássaros</strong> e o sol da manhã na varanda. O tempo é de vocês, sem pressa, com a <strong>vista das montanhas</strong>.</p>
+      <p>O resto do dia também. Um passeio até a cachoeira, uma trilha, uma escalada ou simplesmente uma espreguiçadeira no gramado. Quando o sol se põe, o céu muda de cor, vocês acendem a fogueira e o <strong>silêncio da serra</strong> toma conta.</p>
       <p>À noite, o romance acontece sem esforço: a luz da fogueira, a cama com vista para o mato, o <strong>céu estrelado</strong> sem as luzes da cidade, e um <strong>jantar com vinho</strong> feito a dois, com amor.</p>
       <p>Seja uma <strong>comemoração</strong>, um <strong>pedido de casamento</strong> ou só um <strong>fim de semana para desligar</strong>, a cabana cabe no que vocês quiserem viver.</p>
     </div>
@@ -561,12 +575,12 @@ footer .platforms a{border:1px solid rgba(251,244,237,.5);border-radius:99px;pad
         </div>
         <figure class="moment tall">
           <img src="img/fogueira-v.jpg" alt="Roda de pedras da fogueira com duas cadeiras de madeira, vista por entre folhas" loading="lazy">
-          <figcaption>Área da fogueira com cadeiras. Lenha para uma noite de fogueira.</figcaption>
+          <figcaption>Área da fogueira com cadeiras.</figcaption>
         </figure>
         <div class="pair">
           <figure class="moment">
             <img src="img/varanda.jpg" alt="Hóspede ao sol numa poltrona da varanda" loading="lazy">
-            <figcaption>Varanda com sol da manhã.</figcaption>
+            <figcaption>Varanda com sol da tarde.</figcaption>
           </figure>
           <figure class="moment">
             <img src="img/porsol.jpg" alt="Pôr do sol entre galhos, com montanhas ao fundo" loading="lazy">
@@ -630,7 +644,8 @@ footer .platforms a{border:1px solid rgba(251,244,237,.5);border-radius:99px;pad
         <ul class="list">
           <li>Chalé independente, com entrada separada e cerca. É bem seguro, inclusive para quem viaja só.</li>
           <li>Sem TV, o tempo é para conversar, ler ou olhar a serra.</li>
-          <li>A cozinha é completa, com café e temperos. Mercados a 10 minutos.</li>
+          <li>Não servimos café da manhã.</li>
+          <li>A cozinha é completa, com café e temperos. Mercados a 10 minutos de carro.</li>
           <li><strong>Entrada autônoma.</strong> Informamos sobre as chaves assim que a reserva é confirmada.</li>
         </ul>
       </div>
@@ -692,24 +707,33 @@ footer .platforms a{border:1px solid rgba(251,244,237,.5);border-radius:99px;pad
       <table class="prices">
         <thead><tr><th scope="col">Diária</th><th scope="col" class="pix">No PIX</th><th scope="col">No cartão<small>em até 6x</small></th></tr></thead>
         <tbody>
-          <tr><td>Domingo a quinta</td><td class="pix"><span class="cur">R$</span>300</td><td class="card"><span class="cur">R$</span>340</td></tr>
-          <tr><td>Sexta e sábado</td><td class="pix"><span class="cur">R$</span>345</td><td class="card"><span class="cur">R$</span>385</td></tr>
+          <tr><td>Domingo a quinta</td><td class="pix"><span class="cur">R$</span>300</td><td class="card"><span class="cur">R$</span>340<small class="inst">6x de R$&nbsp;56,67</small></td></tr>
+          <tr><td>Sexta e sábado</td><td class="pix"><span class="cur">R$</span>345</td><td class="card"><span class="cur">R$</span>385<small class="inst">6x de R$&nbsp;64,17</small></td></tr>
         </tbody>
       </table>
-      <p class="note">Um fim de semana de sexta a domingo (2 noites) fica em <strong>R$ 690 no PIX</strong> ou <strong>R$ 770 no cartão</strong>.</p>
+      <p class="note">Um fim de semana de sexta a domingo (2 noites) fica em <strong>R$ 690 no PIX</strong> ou <strong>R$ 770 no cartão</strong> (ou 6x de R$&nbsp;128,33).</p>
+      <div class="pacote">
+        <span class="pacote-tag">Pacote de Ano Novo</span>
+        <p class="pacote-noites">4 noites, com duas opções de datas:</p>
+        <ul class="pacote-datas">
+          <li><strong>30/12 a 03/01</strong></li>
+          <li><strong>31/12 a 04/01</strong></li>
+        </ul>
+        <p class="pacote-preco"><span class="cur">R$</span>2.062 <span class="pacote-desc">13% de desconto</span></p>
+        <p class="pacote-parc">em até <strong>6x de R$&nbsp;343,67</strong> no cartão</p>
+      </div>
       <p class="note">Os valores podem variar em feriados e datas especiais.</p>
       <div class="direct">
         <img class="flor-img" src="img/flor-musgo.png" alt="" width="240" height="235">
-        <p>Reservando direto com a Cris, vocês pagam <strong>até 25% a menos</strong> do que no Airbnb.</p>
+        <p>Reservando direto com a Cris, vocês <strong>pagam menos</strong>, porque não há a taxa da plataforma.</p>
       </div>
       <ol class="steps" id="reserva">
         <li><div><strong>Vocês escolhem a data</strong><span>A Cris confirma a disponibilidade pelo WhatsApp.</span></div></li>
-        <li><div><strong>Sinal de 50%</strong><span>Para garantir a reserva.</span></div></li>
-        <li><div><strong>O restante no check-in</strong><span>A outra metade, no dia em que vocês chegam.</span></div></li>
+        <li><div><strong>Vocês garantem a reserva</strong><span><b>No PIX:</b> sinal de 50% para reservar e o restante no check-in.</span><span><b>No cartão:</b> o valor total, parcelado em até 6x, como vocês preferirem.</span></div></li>
       </ol>
       <div class="rules">
         <p>Nos finais de semana, a estadia mínima é de 2 noites.</p>
-        <p>Cancelando com pelo menos 5 dias de antecedência, o sinal é devolvido.</p>
+        <p>Cancelando com pelo menos 5 dias de antecedência, o valor pago é devolvido.</p>
       </div>
       <a class="btn btn-main btn-block wa-inline" href="https://wa.me/5521996071070?text=Oi%2C%20Cris%21%20Vi%20a%20p%C3%A1gina%20da%20cabana%20e%20os%20valores%2C%20e%20queria%20consultar%20a%20disponibilidade%20para%20as%20datas%3A%20" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Reservar pelo WhatsApp</a>
     </div>
@@ -720,16 +744,17 @@ footer .platforms a{border:1px solid rgba(251,244,237,.5);border-radius:99px;pad
       <div class="kicker">Onde fica</div>
       <h2>Na Região Serrana, perto de Itaipava</h2>
       <div class="map map-live">
-        <iframe title="Mapa da região do Vale do Cuiabá, Itaipava" src="https://www.google.com/maps?q=Vale+do+Cuiab%C3%A1,+Itaipava,+Petr%C3%B3polis+-+RJ&amp;z=12&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <iframe title="Mapa da Cabana Cantagalo, na Estrada do Cantagalo, Itaipava" src="https://www.google.com/maps?q=Estrada+do+Cantagalo,+500,+Itaipava,+Petr%C3%B3polis+-+RJ&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
       <p class="note soft">O endereço exato é enviado depois da reserva confirmada.</p>
+      <p class="near-title">Distâncias de carro</p>
       <ul class="near">
-        <li><span>Mercados e restaurantes</span><span class="d">10 min</span></li>
-        <li><span>São José Mountain Bike</span><span class="d">10 min</span></li>
-        <li><span>Haras Arion</span><span class="d">10 min</span></li>
-        <li><span>Cachoeira da Macumba</span><span class="d">20 min</span></li>
-        <li><span>Trilha do Pinheirinho, no Vale da Lua</span><span class="d">20 min</span></li>
-        <li><span>Centro de Itaipava</span><span class="d">25 min</span></li>
+        <li><span>Mercados e restaurantes</span><span class="d">10 min de carro</span></li>
+        <li><span>São José Mountain Bike</span><span class="d">10 min de carro</span></li>
+        <li><span>Haras Arion</span><span class="d">10 min de carro</span></li>
+        <li><span>Cachoeira da Macumba</span><span class="d">20 min de carro</span></li>
+        <li><span>Trilha do Pinheirinho, no Vale da Lua</span><span class="d">20 min de carro</span></li>
+        <li><span>Centro de Itaipava</span><span class="d">25 min de carro</span></li>
       </ul>
     </div>
   </section>
