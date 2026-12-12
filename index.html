@@ -442,6 +442,16 @@ h3{font-size:1.25rem;line-height:1.2;margin-bottom:.6rem}
 .pacote-desc{font-family:var(--font-body);font-size:.95rem;font-weight:700;background:var(--rosa-petala);color:var(--musgo);border-radius:99px;padding:.15rem .6rem;vertical-align:middle;margin-left:.3rem}
 .pacote-parc{font-size:1.1rem}
 
+.promo{display:flex;flex-direction:column;align-items:center;gap:.25rem;text-align:center;text-decoration:none;background:var(--rosa-botao);color:#fff;padding-block:.9rem 1rem;padding-left:var(--gutter-l);padding-right:var(--gutter-r)}
+.promo:hover{background:var(--rosa-botao-hover)}
+.promo-tag{font-size:.85rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--rosa-petala)}
+.promo-txt{font-size:1.05rem;line-height:1.35}
+.promo-txt strong{font-weight:700}
+.promo-cta{font-size:.95rem;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#reveillon{scroll-margin-top:1rem}
+
 /* VALORES */
 .values{background:var(--musgo);color:var(--creme)}
 .values h2{color:var(--creme)}
@@ -552,6 +562,11 @@ footer .platforms a{border:1px solid rgba(251,244,237,.5);border-radius:99px;pad
 
 <div class="wrap">
 
+  <a class="promo" href="#reveillon">
+    <span class="promo-tag">Réveillon na serra</span>
+    <span class="promo-txt">Ainda temos datas! 4 noites por <strong>R$&nbsp;1.850</strong>, em até 6x de R$&nbsp;308,33</span>
+    <span class="promo-cta">Ver datas ↓</span>
+  </a>
   <header class="hero">
     <h1 class="sr-only">Cabana Cantagalo: chalé romântico para casais em Itaipava, Petrópolis – RJ</h1>
     <img src="img/capa-full.jpg" alt="Cabana Cantagalo, seu refúgio romântico na serra do Rio: a cabana vista por entre folhas de bananeira, com a pedra ao fundo" width="1080" height="1350">
@@ -725,7 +740,7 @@ footer .platforms a{border:1px solid rgba(251,244,237,.5);border-radius:99px;pad
         </tbody>
       </table>
       <p class="note">Um fim de semana de sexta a domingo (2 noites) fica em <strong>R$ 690 no PIX</strong> ou <strong>R$ 770 no cartão</strong> (ou 6x de R$&nbsp;128,33).</p>
-      <h3 class="pacote-titulo">Pacote de Ano Novo</h3>
+      <h3 class="pacote-titulo" id="reveillon">Pacote de Ano Novo</h3>
       <div class="pacote">
         <p class="pacote-noites">4 noites, com duas opções de datas:</p>
         <ul class="pacote-datas">
